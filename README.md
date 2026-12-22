@@ -36,12 +36,14 @@ My strength is combining deep security operations experience with a broad engine
 
 - Develop, maintain and refine threat detection content within the **OpenTIDE** framework.
 - Support the operation and tuning of **Stamus Networks IDS** for network threat detection and investigation.
+- Support the operation of **Stamus Networks IDS** for network threat detection and investigation.
 - Engineer and tune **Splunk** detection logic, including advanced SPL searches, data model analytics, risk-based detection use cases, automation and noise reduction.
 - Analyse web application and service exposure patterns, security events and HTTP telemetry to improve detection quality.
 - Work on security monitoring involving web applications and cloud environments, including **Azure** and **AWS**.
 
 ### November 2017 – December 2021 | Security SOC Analyst
 **European Commission**
+**Location:** Luxembourg
 
 - Operated **Cisco Firepower NIDS** and tuned **Snort** signatures for diverse environments.
 - Investigated incidents and analysed security logs using **ArcSight ESM**, **Logger** and other SIEM tools.
@@ -115,7 +117,7 @@ Mobile-first, local-processing audiovisual application featuring facial and voic
 **Focus:** modular JavaScript, Web Audio API, multimedia processing, performance and mobile UX.
 
 ### Local AI & Agent Engineering
-Practical experimentation with **OpenClaw**, **Ollama** and **Qwen**, including local LLM inference, WSL networking, GPU acceleration and agent configuration. Additional personal projects include **LUCRITAS, LiquiWatch, SIMB and AETHERIA**, exploring AI-assisted programming, automation and reasoning.
+Practical experimentation with **OpenClaw**, **Ollama** and **Qwen**, including local LLM inference, WSL networking, GPU acceleration and agent configuration. Other private experiments focus on AI-assisted programming, automation and reasoning.
 
 ---
 
