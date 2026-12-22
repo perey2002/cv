@@ -35,6 +35,7 @@ My strength is combining deep security operations experience with a broad engine
 **European Commission — DIGIT S2**
 
 - Develop, maintain and refine threat detection content within the **OpenTIDE** framework.
+- Support the operation and tuning of **Stamus Networks IDS** for network threat detection and investigation.
 - Support the operation of **Stamus Networks IDS** for network threat detection and investigation.
 - Engineer and tune **Splunk** detection logic, including advanced SPL searches, data model analytics, risk-based detection use cases, automation and noise reduction.
 - Analyse web application and service exposure patterns, security events and HTTP telemetry to improve detection quality.
